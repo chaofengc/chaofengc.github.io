@@ -8,6 +8,10 @@
       "project": "https://elaxegan.github.io/uniflow-rs/",
       "corresponding_authors": ["Chaofeng Chen"]
     },
+    "liu2026drift": {
+      "pdf": "https://arxiv.org/abs/2601.12401",
+      "github": "https://github.com/NJU-RL/DRIFT"
+    },
     "gan2026geomar": {
       "pdf": "https://arxiv.org/abs/2608.03923",
       "github": "https://github.com/BRL-SYSU/GeoMAR"
