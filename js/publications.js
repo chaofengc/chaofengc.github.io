@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Function to load publication config data
   async function loadPublicationConfig() {
     try {
-      const response = await fetch('data/publication-config.json');
+      const response = await fetch('data/publication-config.json?v=20261218-3');
       if (!response.ok) {
         throw new Error('Failed to load publication config');
       }
@@ -604,7 +604,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // First try to load the external BIB file
     try {
-      const response = await fetch('data/publications.bib');
+      const response = await fetch('data/publications.bib?v=20261218-2');
       if (!response.ok) {
         throw new Error('Failed to load publications.bib file');
       }

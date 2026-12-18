@@ -30,7 +30,7 @@
         newsScroll.setAttribute('aria-busy', 'true');
 
         try {
-            var response = await fetch('data/news.json?v=20261211-1');
+            var response = await fetch('data/news.json?v=20261218-3');
             if (!response.ok) {
                 throw new Error('HTTP error: ' + response.status);
             }

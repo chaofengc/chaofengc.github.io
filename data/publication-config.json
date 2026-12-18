@@ -1,5 +1,12 @@
 {
   "publications": {
+    "jiang2026geosvs": {
+      "image": "images/publications/arxiv2026_geosvs.png",
+      "select": true,
+      "pdf": "https://arxiv.org/abs/2612.28176",
+      "github": "https://github.com/MindVision-AI/GeoSVS",
+      "project": "https://mindvision-ai.github.io/GeoSVS/"
+    },
     "he2026uniflowrs": {
       "image": "images/publications/arxiv2026_uniflow_rs.png",
       "select": true,
@@ -26,7 +33,6 @@
     },
     "li2025gsmorph": {
       "image": "images/publications/arxiv2025_gsmorph.png",
-      "select": true,
       "pdf": "https://arxiv.org/abs/2510.02034",
       "corresponding_authors": ["Chaofeng Chen"],
       "github": "https://github.com/baiyunshu/gaussionmorphing",
@@ -40,7 +46,6 @@
     },
     "li20252dgaussiansplattingsemantic": {
       "image": "images/publications/arxiv2025_gsinpaint.png",
-      "select": true,
       "pdf": "https://arxiv.org/abs/2509.01964",
       "github": "https://github.com/hitlhy715/2DGS_inpaint"
     },
