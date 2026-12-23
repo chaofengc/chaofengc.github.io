@@ -1,5 +1,15 @@
 {
   "publications": {
+    "zhen2027infinityface": {
+      "image": "images/publications/ICLR2027_infinityface.webp",
+      "select": false,
+      "corresponding_authors": ["Dan Zeng"]
+    },
+    "wu2027raeface": {
+      "image": "images/publications/ICLR2027_raeface.webp",
+      "select": false,
+      "corresponding_authors": ["Dan Zeng"]
+    },
     "jiang2026geosvs": {
       "image": "images/publications/arxiv2026_geosvs.png",
       "select": true,
@@ -21,7 +31,10 @@
     },
     "gan2026geomar": {
       "pdf": "https://arxiv.org/abs/2608.03923",
-      "github": "https://github.com/BRL-SYSU/GeoMAR"
+      "github": "https://github.com/BRL-SYSU/GeoMAR",
+      "project": "https://brl-sysu.github.io/GeoMAR/",
+      "co_first_authors": ["Lu Gan", "Hanyu Yan"],
+      "corresponding_authors": ["Dan Zeng"]
     },
     "ma2026desap": {
       "pdf": "https://arxiv.org/abs/2604.11240"

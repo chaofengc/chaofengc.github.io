@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Function to load publication config data
   async function loadPublicationConfig() {
     try {
-      const response = await fetch('data/publication-config.json?v=20261218-3');
+      const response = await fetch('data/publication-config.json?v=20261218-4');
       if (!response.ok) {
         throw new Error('Failed to load publication config');
       }
@@ -172,13 +172,16 @@ document.addEventListener('DOMContentLoaded', function() {
   
       const venueHtml = `${venueCore}, ${pub.year || ''}${acceptInfo ? ' ' + acceptInfo : ''}`;
       
+      const paperUrl = pubConfig.pdf || pub.url || pub.pdf;
+      const isOpenReview = paperUrl?.startsWith('https://openreview.net/forum?');
+      const paperLabel = isOpenReview ? 'OpenReview' : 'PDF';
+
       // If on publications page, add inline links to venue
       if (isPublicationsPage) {
         const inlineLinks = [];
         
-        // PDF link
-        if (pubConfig.pdf || pub.url || pub.pdf) {
-          inlineLinks.push(`<a href="${pubConfig.pdf || pub.url || pub.pdf || '#'}" target="_blank">PDF</a>`);
+        if (paperUrl) {
+          inlineLinks.push(`<a href="${paperUrl}" target="_blank">${paperLabel}</a>`);
         }
         
         // Code link (plain text, no badge)
@@ -224,13 +227,13 @@ document.addEventListener('DOMContentLoaded', function() {
         links.className = 'publication-links';
         yearLinksContainer.appendChild(links);
         
-        // PDF link from config
-        if (pubConfig.pdf || pub.url || pub.pdf) {
-          const pdfLink = document.createElement('a');
-          pdfLink.href = pubConfig.pdf || pub.url || pub.pdf || '#';
-          pdfLink.innerHTML = '<i class="far fa-file-pdf" aria-hidden="true"></i><span>PDF</span>';
-          pdfLink.target = '_blank';
-          links.appendChild(pdfLink);
+        if (paperUrl) {
+          const paperLink = document.createElement('a');
+          const icon = isOpenReview ? 'fas fa-arrow-up-right-from-square' : 'far fa-file-pdf';
+          paperLink.href = paperUrl;
+          paperLink.innerHTML = `<i class="${icon}" aria-hidden="true"></i><span>${paperLabel}</span>`;
+          paperLink.target = '_blank';
+          links.appendChild(paperLink);
         }
 
         if (pubConfig.project) {
@@ -604,7 +607,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // First try to load the external BIB file
     try {
-      const response = await fetch('data/publications.bib?v=20261218-2');
+      const response = await fetch('data/publications.bib?v=20261218-4');
       if (!response.ok) {
         throw new Error('Failed to load publications.bib file');
       }
